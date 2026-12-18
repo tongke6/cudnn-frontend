@@ -1,0 +1,130 @@
+docs/operations/determinism.md
+  s_dd341e1e27d7d7::t_d5413f27c4a1a8 1135-1136
+  s_748a19395384ac::t_8be9ff6089a15f 184
+  s_748a19395384ac::t_199da1868e6a9d 185-186,1130-1133,1137-1138
+  s_0ae6ecdba64479::t_a1b420a1adff39 1139-1140
+  s_0ae6ecdba64479::t_a58c1e8d9636fc 1141-1142
+python/cudnn/deepseek_sparse_attention/sparse_attention_backward/_interface_sm90.py
+  s_0ae6ecdba64479::t_751634c9af824f 128,131,337
+  s_0ae6ecdba64479::t_9c72fc981e6dc9 194,252-254,600,606,617,620
+  s_0ae6ecdba64479::t_a8ff61545a3e22 98-107,459,528,616
+  s_0ae6ecdba64479::t_aacc4650563924 113-116,338
+  s_0ae6ecdba64479::t_940ee70c0f67b0 73,108-112,117-118,129,134-135,308-309,320-321,329-333,520,556,596-599
+test/python/determinism_goldens/dac99fee186a1709/dsa-sm90-fp32-dkv-records-d512.json
+  s_dd341e1e27d7d7::t_8d1d4673e793f2 55,101
+  s_0ae6ecdba64479::t_1edce48109cbdb 1-54,56-62,64-100,102-111
+  s_0ae6ecdba64479::t_9d78736328a07b 63
+test/AGENTS.md
+  s_748a19395384ac::t_5ad8e7c2dbd7dd 251
+  s_dd341e1e27d7d7::t_fa9068d8374ac1 252
+  s_0ae6ecdba64479::t_5e434380892155 317
+python/cudnn/deepseek_sparse_attention/sparse_attention_backward/api.py
+  s_0ae6ecdba64479::t_9c72fc981e6dc9 72,375,686,717-718,839
+  s_0ae6ecdba64479::t_940ee70c0f67b0 607
+  s_0ae6ecdba64479::t_751634c9af824f 581-583
+python/cudnn/deepseek_sparse_attention/sparse_attention_backward/dsa_bwd_sm90.py
+  s_0ae6ecdba64479::t_2d1909cd82df7d 733,761,2076,2126-2131,2174-2189
+  s_0ae6ecdba64479::t_aacc4650563924 2078,2104,2125
+  s_748a19395384ac::t_d4540fd6a15c7e 2141-2150
+  s_0ae6ecdba64479::t_a8ff61545a3e22 2043,2151-2152,3259,3287
+  s_748a19395384ac::t_8be9ff6089a15f 2190-2196
+  s_0ae6ecdba64479::t_9c72fc981e6dc9 3130,3132,3255,3277
+  s_748a19395384ac::t_4176e65a125a1e 3133-3134,3179,3182-3187,3212-3215,3217-3222,3224-3228,3230-3236,3239-3241,3248-3249,3262
+  s_748a19395384ac::t_41e8f585dce9a2 3223,3229,3237-3238
+test/python/determinism_goldens/dac99fee186a1709/dsa-sm90-fp32-dkv-shards-d512.json
+  s_dd341e1e27d7d7::t_030b7d7e49d16d 101
+  s_0ae6ecdba64479::t_1edce48109cbdb 1-62,64-100,102-111
+  s_0ae6ecdba64479::t_9d78736328a07b 63
+test/python/determinism_goldens/dac99fee186a1709/dsa-sm90-fp32-dkv-records-d576.json
+  s_dd341e1e27d7d7::t_28fddcb0fe317a 55,101
+  s_0ae6ecdba64479::t_1edce48109cbdb 1-54,56-62,64-100,102-111
+  s_0ae6ecdba64479::t_9d78736328a07b 63
+test/python/determinism_goldens/dac99fee186a1709/dsa-sm90-fp32-dkv-shards-d576.json
+  s_0ae6ecdba64479::t_1edce48109cbdb 1-62,64-100,102-111
+  s_0ae6ecdba64479::t_9d78736328a07b 63
+  s_dd341e1e27d7d7::t_e5b7dc480f5ca5 101
+test/python/deepseek_sparse_attention/cutedsl/test_DSA_determinism.py
+  s_0ae6ecdba64479::t_f0ad339b932dd9 6-7,38,94,116,118-121,124,132,137,324,395-401,403-418,421-422,427,434,436-441
+  s_0ae6ecdba64479::t_4d34e118dfd867 419-420,423-426,428-433,435
+  s_0ae6ecdba64479::t_aaa325eab8e787 402
+test/python/deepseek_sparse_attention/cutedsl/test_DSA_sparse_attention_backward.py
+  s_748a19395384ac::t_4176e65a125a1e 4805
+  s_0ae6ecdba64479::t_9bb974a5fefa50 4850-4897
+  s_0ae6ecdba64479::t_fec2af0d605f31 4750-4754,4986-4991,5017,5033-5037,5042-5044,5046-5056
+  s_0ae6ecdba64479::t_aacc4650563924 4919-4920,4963,4969
+  s_748a19395384ac::t_f7e6e519feca4b 7726-7728,7736,7743
+  s_0ae6ecdba64479::t_3d73f5b38c07c5 7850
+  s_0ae6ecdba64479::t_4d34e118dfd867 7650-7652,7812,7822,7847-7849
+  s_0ae6ecdba64479::t_f7ce049a78708d 4839-4849,4898,4939-4944,4958-4962,4964-4968,4970-4977
+docs/operations/sparse_attention/dsa.md
+  s_0ae6ecdba64479::t_751634c9af824f 843-844
+  s_0ae6ecdba64479::t_1edce48109cbdb 878
+  s_748a19395384ac::t_9bd0b700e48edc 846-850
+  s_0ae6ecdba64479::t_a58c1e8d9636fc 838-842,883-895
+test/python/determinism_goldens/README.md
+  s_0ae6ecdba64479::t_4d0a0d26989e39 8854-8855,8857,8860-8880
+  s_dd341e1e27d7d7::t_7155314fa7db4f 8792,8881-8882,8885-8896,8898-8903
+  s_0ae6ecdba64479::t_feb82cfa7b391b 8838
+  s_748a19395384ac::t_199da1868e6a9d 3842,8907-8919,8928-8929
+  s_748a19395384ac::t_12b21be4452360 8831-8832,8856,8883-8884
+  s_0ae6ecdba64479::t_5a6c1d132ba98d 8793-8801,8810,8812,8816-8821,8826-8830,8839-8841,8844-8845
+  s_748a19395384ac::t_54caec90b736f3 8805,8807-8809,8811,8842-8843,8858-8859,8897
+  s_748a19395384ac::t_aa3c8f449773d7 8806
+  s_748a19395384ac::t_8be9ff6089a15f 8754,8757
+  s_748a19395384ac::t_a5da99dc26e4dc 8802-8804,8824-8825
+  s_0ae6ecdba64479::t_381cea2535f5bf 8790-8791,8813-8815,8846-8853
+  s_0ae6ecdba64479::t_61dd4b24e397b5 8822-8823,8833-8837
+  s_748a19395384ac::t_53b56ce227b682 8905-8906,8930-8937
+  s_748a19395384ac::t_3a25dd500edb99 8920-8927
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c2e59b89b0464cd8cb662f24c4e2aeb00acf5cb0",
+  "prompts": {},
+  "sessions": {
+    "s_0ae6ecdba64479": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26aac-60b0-78a0-b301-a53cb1132437",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_748a19395384ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28412-7254-7923-bf2e-7fcced529bca",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    },
+    "s_dd341e1e27d7d7": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7bc48671-2aed-47b7-976d-144ef87f18ff",
+        "model": "antchat/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_12b21be4452360": 3,
+    "t_199da1868e6a9d": 6,
+    "t_1edce48109cbdb": 1,
+    "t_381cea2535f5bf": 1,
+    "t_3a25dd500edb99": 6,
+    "t_4176e65a125a1e": 5,
+    "t_41e8f585dce9a2": 5,
+    "t_4d34e118dfd867": 1,
+    "t_53b56ce227b682": 5,
+    "t_9c72fc981e6dc9": 1,
+    "t_a5da99dc26e4dc": 3,
+    "t_aa3c8f449773d7": 7,
+    "t_aaa325eab8e787": 1,
+    "t_d4540fd6a15c7e": 6,
+    "t_f0ad339b932dd9": 1,
+    "t_f7e6e519feca4b": 6,
+    "t_fec2af0d605f31": 1
+  }
+}
