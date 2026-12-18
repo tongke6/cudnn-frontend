@@ -1,0 +1,20 @@
+python/cudnn/deepseek_sparse_attention/score_recompute/dense_score_recompute_sm100.py
+  h_1bc82c4a2bb6e9 463-464,466-470
+python/cudnn/deepseek_sparse_attention/score_recompute/dense_score_recompute_sm90.py
+  h_1bc82c4a2bb6e9 387
+python/cudnn/deepseek_sparse_attention/score_recompute/sparse_score_recompute_sm100.py
+  h_1bc82c4a2bb6e9 465-466,468-475
+python/cudnn/deepseek_sparse_attention/score_recompute/sparse_score_recompute_sm90.py
+  h_1bc82c4a2bb6e9 334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "de111d0ab28937238526bffb9a496e21cc9fc71b",
+  "prompts": {},
+  "humans": {
+    "h_1bc82c4a2bb6e9": {
+      "author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}
