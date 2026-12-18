@@ -1,0 +1,45 @@
+docs/operations/sparse_attention/dsa.md
+  s_475c40991f0613::t_8af6aeaef9f13b 1265-1275,1284
+test/python/determinism_goldens/README.md
+  s_475c40991f0613::t_dff45ec5cbecde 9444-9482
+python/cudnn/deepseek_sparse_attention/indexer_top_k/indexer_top_k_decode_varlen.py
+  s_475c40991f0613::t_4d75697a3e813d 514-540,562-565,567-574,697-698,724,740-741,748-755,840-841,844
+test/python/determinism_goldens/53aefe9e8f548195/dsa-indexer-top-k-zero-scratch-float16.json
+  s_475c40991f0613::t_3a0223e0cb4507 1-59
+python/cudnn/deepseek_sparse_attention/indexer_top_k/api.py
+  s_475c40991f0613::t_4d75697a3e813d 154-155,266,268-272,293,312-313,323-324,327-328,342-353,370,409-410,475-476
+docs/operations/determinism.md
+  s_475c40991f0613::t_07a094415f7cfb 193-194
+test/python/determinism_goldens/53aefe9e8f548195/dsa-indexer-top-k-zero-scratch-bfloat16.json
+  s_475c40991f0613::t_3a0223e0cb4507 1-59
+test/python/determinism_goldens/53aefe9e8f548195/dsa-indexer-top-k-zero-scratch-float32.json
+  s_475c40991f0613::t_3a0223e0cb4507 1-59
+test/python/deepseek_sparse_attention/cutedsl/test_DSA_indexer_top_k.py
+  s_475c40991f0613::t_4d75697a3e813d 11,1157-1232,1235-1249
+  s_475c40991f0613::t_399671d077443b 1233-1234
+  s_475c40991f0613::t_4a42f51191e6c7 1250-1251
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e22bbf5c254750e0f12822d7f195d6686b36f729",
+  "prompts": {},
+  "sessions": {
+    "s_475c40991f0613": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2880c-bea3-7951-beaa-aa2086bf9047",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_07a094415f7cfb": 2,
+    "t_399671d077443b": 2,
+    "t_3a0223e0cb4507": 2,
+    "t_4d75697a3e813d": 2,
+    "t_8af6aeaef9f13b": 2,
+    "t_dff45ec5cbecde": 2
+  }
+}
